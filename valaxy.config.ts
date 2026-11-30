@@ -49,7 +49,20 @@ export default defineValaxyConfig<ThemeConfig>({
       { text: '文章', link: '/posts/' },
       { text: '简历', link: '/cv/' },
     ],
-    pages: [],
+    pages: [
+      {
+        name: '分类',
+        url: '/categories/',
+        icon: 'i-ri-apps-line',
+        color: '#A67C52',
+      },
+      {
+        name: '标签',
+        url: '/tags/',
+        icon: 'i-ri-bookmark-3-line',
+        color: '#A67C52',
+      },
+    ],
     footer: {
       powered: true,
       cloud: {

@@ -10,6 +10,27 @@ Built with [Valaxy](https://valaxy.site/) and the [Yun theme](https://valaxy.sit
 - Add articles under `pages/posts/`.
 - Edit `pages/cv.md` for the résumé.
 
+## Article format
+
+Create a Markdown file such as `pages/posts/first-post.md`:
+
+```md
+---
+layout: post
+title: 文章标题
+date: 2026-11-30 12:00:00
+categories:
+  - 随笔
+tags:
+  - 学习
+excerpt: 用一两句话概括这篇文章。
+---
+
+从这里开始写正文。
+```
+
+The Yun theme displays posts as cards with the title, publication date, reading information, and excerpt. Pushing the Markdown file to `master` automatically publishes it.
+
 ## Local preview
 
 ```sh
