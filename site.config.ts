@@ -22,7 +22,7 @@ export default defineSiteConfig({
     {
       name: '洛谷',
       link: 'https://www.luogu.com.cn/user/184121',
-      icon: 'i-ri-code-s-slash-line',
+      icon: 'luogu-icon',
       color: '#4b91e2',
     },
     {
