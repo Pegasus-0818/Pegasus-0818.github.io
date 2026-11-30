@@ -51,15 +51,15 @@ export default defineValaxyConfig<ThemeConfig>({
     ],
     pages: [
       {
-        name: '分类',
-        url: '/categories/',
-        icon: 'i-ri-apps-line',
+        name: '关于我',
+        url: '/about/',
+        icon: 'i-ri-user-3-line',
         color: '#A67C52',
       },
       {
-        name: '标签',
-        url: '/tags/',
-        icon: 'i-ri-bookmark-3-line',
+        name: '项目',
+        url: '/projects/',
+        icon: 'i-ri-folder-3-line',
         color: '#A67C52',
       },
     ],
