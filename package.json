@@ -5,7 +5,7 @@
   "packageManager": "pnpm@9.15.9",
   "scripts": {
     "dev": "valaxy",
-    "build": "valaxy build --ssg --output dist",
+    "build": "valaxy build --ssg --output dist && node music.mjs",
     "preview": "vite preview --outDir dist"
   },
   "dependencies": {
