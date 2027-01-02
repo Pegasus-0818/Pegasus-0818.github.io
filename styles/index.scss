@@ -60,3 +60,7 @@ html.dark #app::before {
   background: url('/images/luogu-icon.png') center / contain no-repeat;
 }
 
+#app h2[id^="before-20-"] {
+  font-size: clamp(16px, 2.3vw, 18px);
+  line-height: 1.5;
+}
