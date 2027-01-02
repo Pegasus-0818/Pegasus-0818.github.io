@@ -1,16 +1,7 @@
 ---
 title: 项目
 aside: false
+nav: false
 ---
 
-## [Before 20：飘絮](/projects/before-20/piaoxu/)
-
-共 10 篇
-
-## [Before 20：诗云](/projects/before-20/shiyun/)
-
-共 9 篇
-
-## [Before 20：世界处处皆情语](/projects/before-20/qingyu/)
-
-共 10 篇
+项目内容会在整理后添加。
