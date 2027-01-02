@@ -3,7 +3,7 @@ title: "静悟人生真谛，乐享人世美好"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>----读《在人间》有感</p>
 
@@ -25,4 +25,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-09/)　·　[返回目录](/projects/before-20/)
+[上一篇](/projects/before-20/piaoxu-09/)　·　[返回目录](/projects/before-20/piaoxu/)

@@ -3,7 +3,7 @@ title: "幸会，运动男孩"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>开学前的最后一个周日，和老朋友们再次相聚在球场，打一场寒假的告别战。</p>
 
@@ -37,4 +37,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-03/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-05/)
+[上一篇](/projects/before-20/piaoxu-03/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-05/)

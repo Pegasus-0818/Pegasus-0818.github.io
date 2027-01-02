@@ -3,7 +3,7 @@ title: "越过山丘--写在2021伊始"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>旅人终于爬上了山巅。迈出最后一步，他坐倒，大口大口地喘着气。</p>
 
@@ -69,4 +69,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-08/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-10/)
+[上一篇](/projects/before-20/piaoxu-08/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-10/)

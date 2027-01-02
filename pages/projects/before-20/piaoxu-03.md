@@ -3,7 +3,7 @@ title: "回首向来萧瑟处，也无风雨也无晴"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>窗外蝉鸣聒噪，已是初夏却仍有凉风阵阵。午后的阳光慵懒地撒向大地，其中一抹跨过窗台，来到我的桌前。</p>
 
@@ -77,4 +77,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-02/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-04/)
+[上一篇](/projects/before-20/piaoxu-02/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-04/)

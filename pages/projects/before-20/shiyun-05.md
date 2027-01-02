@@ -3,7 +3,7 @@ title: "梦中的歌谣"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>轻轻地闭眼，眼帘遮挡了视线；</span><br>
@@ -31,4 +31,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-04/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-06/)
+[上一篇](/projects/before-20/shiyun-04/)　·　[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-06/)

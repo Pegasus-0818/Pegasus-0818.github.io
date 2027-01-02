@@ -3,7 +3,7 @@ title: "满眼星辰，尽着烟花"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>在我的记忆里，过年就是家人相聚，团圆饭，红包，春晚，</p>
 
@@ -63,4 +63,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-06/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-08/)
+[上一篇](/projects/before-20/piaoxu-06/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-08/)

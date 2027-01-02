@@ -3,7 +3,7 @@ title: "夜晚，一直都很安好呢"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>开学前最后一个夜晚了。</p>
 
@@ -51,4 +51,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-03/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-05/)
+[上一篇](/projects/before-20/qingyu-03/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-05/)

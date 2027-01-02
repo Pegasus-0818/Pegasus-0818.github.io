@@ -3,7 +3,7 @@ title: "把一切，留在冬天"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <div style="display:grid;grid-template-columns:1fr 1.25fr;gap:1em;max-width:25em"><span>把一切</span><span>留在冬天</span></div>
@@ -24,4 +24,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-03/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-05/)
+[上一篇](/projects/before-20/shiyun-03/)　·　[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-05/)

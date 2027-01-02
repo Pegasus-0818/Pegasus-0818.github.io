@@ -3,7 +3,7 @@ title: "枕上诗书闲处好"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>枕边有书，睡前必翻上几页，不如此，梦就不踏实。倘有诗书在等着，那个夜晚就多了几分盼头。</p>
 
@@ -29,4 +29,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-05/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-07/)
+[上一篇](/projects/before-20/piaoxu-05/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-07/)

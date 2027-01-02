@@ -3,7 +3,7 @@ title: "白衣辞"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>有海阔兮，滩及巫山。&nbsp;&nbsp;有鸟举兮，翼彼云端。</span><br>
@@ -23,4 +23,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-05/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-07/)
+[上一篇](/projects/before-20/shiyun-05/)　·　[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-07/)

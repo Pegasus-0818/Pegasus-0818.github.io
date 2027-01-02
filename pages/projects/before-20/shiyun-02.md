@@ -3,7 +3,7 @@ title: "作诗的一晌午"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>#将一下午时间葬在写暴力和调bug上所以悲愤不已有感#</span><br>
@@ -28,4 +28,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-01/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-03/)
+[上一篇](/projects/before-20/shiyun-01/)　·　[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-03/)

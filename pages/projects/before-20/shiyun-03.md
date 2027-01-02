@@ -3,7 +3,7 @@ title: "夜作"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>大道如宇宙，无涯而际远。</span><br>
@@ -14,4 +14,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-02/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-04/)
+[上一篇](/projects/before-20/shiyun-02/)　·　[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-04/)

@@ -3,7 +3,7 @@ title: "龙山河之月"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>傍著静静的龙山河走</span><br>
@@ -28,4 +28,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/shiyun-08/)　·　[返回目录](/projects/before-20/)
+[上一篇](/projects/before-20/shiyun-08/)　·　[返回目录](/projects/before-20/shiyun/)

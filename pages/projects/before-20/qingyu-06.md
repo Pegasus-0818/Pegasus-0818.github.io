@@ -3,7 +3,7 @@ title: "彩霞之南"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>我挂念着霞——无论是朝霞还是晚霞，亦或雨天之后，红日在浓重云层中，涂抹的斑驳光影——常常一人走出家门，躺在草地上与鸣虫欢鸟共仰望。</p>
 
@@ -41,4 +41,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-05/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-07/)
+[上一篇](/projects/before-20/qingyu-05/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-07/)

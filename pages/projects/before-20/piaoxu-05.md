@@ -3,7 +3,7 @@ title: "愚人节里说爱你"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>每天都有很多感悟，想要付诸笔尖时，却迟迟落不下笔——思路太多太杂，不知道从何处说起。趁着这个4月1日，把思绪理理，写一些关于愚人节的东西吧。</p>
 
@@ -43,4 +43,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-04/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-06/)
+[上一篇](/projects/before-20/piaoxu-04/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-06/)

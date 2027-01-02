@@ -3,7 +3,7 @@ title: "AFO感怀"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 诗云
+[Before 20：诗云](/projects/before-20/shiyun/)
 
 <div style="line-height:2">
 <span>忆昔杨柳翠青日，</span><br>
@@ -18,4 +18,4 @@ aside: false
 
 ---
 
-[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/shiyun-02/)
+[返回目录](/projects/before-20/shiyun/)　·　[下一篇](/projects/before-20/shiyun-02/)

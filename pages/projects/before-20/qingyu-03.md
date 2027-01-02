@@ -3,7 +3,7 @@ title: "夏夜狂想曲"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>白日里，听说今夜要下雨。立夏后的雨，这是第一场罢？</p>
 
@@ -27,4 +27,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-02/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-04/)
+[上一篇](/projects/before-20/qingyu-02/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-04/)

@@ -3,7 +3,7 @@ title: "最美的相遇"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>花遇见草，有了春天；云遇见冷，有了雨水；天遇见地，有了永恒；人遇见人，有了生命。“蒹葭苍苍，白露为霜。所谓伊人，在水一方。”这是“君子”与 “伊人”间撩动心弦的相遇。“幸会，今晚你好吗？”这是《罗马假日》里安妮公主糊里糊涂的相遇。“遇见你之前，我没有想到过结婚，遇见你之后，我结婚没有想过和别人。”这是杨绛和钱钟书之间决定一生的相遇。</p>
 
@@ -23,4 +23,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-06/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-08/)
+[上一篇](/projects/before-20/qingyu-06/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-08/)

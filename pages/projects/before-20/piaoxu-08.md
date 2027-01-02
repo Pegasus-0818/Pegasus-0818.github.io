@@ -3,7 +3,7 @@ title: "让我们，再次荡起双桨"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>“让我们荡起双桨，</p>
 
@@ -63,4 +63,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-07/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-09/)
+[上一篇](/projects/before-20/piaoxu-07/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-09/)

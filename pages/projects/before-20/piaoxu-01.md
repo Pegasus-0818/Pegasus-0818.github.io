@@ -3,7 +3,7 @@ title: "Kissing The Fire--怀念徐志摩先生"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>不知怎的，夜里忽地想起志摩先生。</p>
 
@@ -57,4 +57,4 @@ aside: false
 
 ---
 
-[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-02/)
+[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-02/)

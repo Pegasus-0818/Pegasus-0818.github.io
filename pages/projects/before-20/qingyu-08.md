@@ -3,7 +3,7 @@ title: "簌雨江南，西湖流光"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>没有雨的江南是没有灵魂的，同样，没有雨的西湖也就没有了那迷离之美。</p>
 
@@ -25,4 +25,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-07/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-09/)
+[上一篇](/projects/before-20/qingyu-07/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-09/)

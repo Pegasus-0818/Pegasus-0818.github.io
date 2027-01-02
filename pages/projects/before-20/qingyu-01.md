@@ -3,7 +3,7 @@ title: "我看见（前记）"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>——《世界处处皆情语》序言</p>
 
@@ -43,4 +43,4 @@ aside: false
 
 ---
 
-[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-02/)
+[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-02/)

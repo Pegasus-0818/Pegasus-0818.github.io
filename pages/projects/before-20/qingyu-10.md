@@ -3,7 +3,7 @@ title: "以我观物，故物皆着我之色彩（后记）"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>----写在《世界处处皆情语》之后</p>
 
@@ -33,4 +33,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-09/)　·　[返回目录](/projects/before-20/)
+[上一篇](/projects/before-20/qingyu-09/)　·　[返回目录](/projects/before-20/qingyu/)

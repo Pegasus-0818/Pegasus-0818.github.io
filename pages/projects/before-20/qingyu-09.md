@@ -3,7 +3,7 @@ title: "邂逅明月"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 世界处处皆情语
+[Before 20：世界处处皆情语](/projects/before-20/qingyu/)
 
 <p>今夜之前，似已很久没有与明月邂逅了。</p>
 
@@ -35,4 +35,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/qingyu-08/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/qingyu-10/)
+[上一篇](/projects/before-20/qingyu-08/)　·　[返回目录](/projects/before-20/qingyu/)　·　[下一篇](/projects/before-20/qingyu-10/)

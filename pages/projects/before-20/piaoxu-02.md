@@ -3,7 +3,7 @@ title: "三番听雨，三般心境------雨夜品《虞美人》"
 aside: false
 ---
 
-[Before 20](/projects/before-20/) · 飘絮
+[Before 20：飘絮](/projects/before-20/piaoxu/)
 
 <p>今天晚上，很大的雨声。</p>
 
@@ -51,4 +51,4 @@ aside: false
 
 ---
 
-[上一篇](/projects/before-20/piaoxu-01/)　·　[返回目录](/projects/before-20/)　·　[下一篇](/projects/before-20/piaoxu-03/)
+[上一篇](/projects/before-20/piaoxu-01/)　·　[返回目录](/projects/before-20/piaoxu/)　·　[下一篇](/projects/before-20/piaoxu-03/)
